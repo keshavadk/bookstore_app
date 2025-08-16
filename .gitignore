@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+*.log
+
+# Virtual environment
+venv/
+env/
+.venv/
+
+# SQLite database
+bookstore.db
+
+# VSCode / PyCharm / IDE configs
+.vscode/
+.idea/
+
+# Streamlit cache
+.streamlit/
+
+# Mac / Linux / Windows system files
+.DS_Store_
